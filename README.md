@@ -14,21 +14,21 @@ Mail, contacts and calendar out of Microsoft 365, to any IMAP, CardDAV and CalDA
 
 *Source, target and folders, each in its own colour.*
 
-![The Mail page during a migration, with progress, source and target.](images/crop-mail.png)
-
-*Safe to stop at any moment: Start migration carries on without duplicates.*
-
 ![The mail folder list, each folder set to Migrate, Archive or Not selected.](images/crop-folders.png)
 
 *Each folder migrated, archived to .mbox, or left behind.*
 
-![The Log page with a calendar upload, its decision log, and a verify step naming what to do next.](images/crop-log.png)
+![The Mail page during a migration, with progress, source and target.](images/crop-mail.png)
 
-*Verify compares source and target; every decision is logged.*
+*Safe to stop at any moment: Start migration carries on without duplicates.*
 
 ![The item log of a contacts upload, one line per contact with its result.](images/crop-items.png)
 
 *Every item accounted for.*
+
+![The Log page with a calendar upload, its decision log, and a verify step naming what to do next.](images/crop-log.png)
+
+*Verify compares source and target; every decision is logged.*
 
 ## In short
 
