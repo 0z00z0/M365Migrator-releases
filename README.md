@@ -1,22 +1,22 @@
 <div align="center">
 <img src="images/logo.png" width="160" alt="M365 Migrator logo">
 <h1>M365 Migrator</h1>
-<p>Mail, contacts and calendar out of Microsoft 365, to any IMAP, CardDAV and CalDAV provider. Read-only at the source, resumable, verified.</p>
+<p>Move your email, calendar and contacts out of Microsoft 365 to a new provider.</p>
 <p><a href="https://github.com/0z00z0/M365Migrator-releases/releases/latest"><b>Download the latest Windows installer</b></a></p>
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top"><h3>Microsoft 365 is only read</h3><p>Nothing in the source is changed or deleted.</p></td>
-<td width="50%" valign="top"><h3>Nothing to set up</h3><p>Sign in in the browser. No app registration, no administrator.</p></td>
+<td width="50%" valign="top"><h3>Take it all with you</h3><p>Email, calendar and contacts, moved to your new provider.</p></td>
+<td width="50%" valign="top"><h3>Your old account is left alone</h3><p>Nothing there is changed or deleted.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>Dry run first</h3><p>Preview every step without writing anything.</p></td>
-<td width="50%" valign="top"><h3>Folder by folder</h3><p>Migrate it, keep it as an .mbox file, or leave it behind.</p></td>
+<td width="50%" valign="top"><h3>Try before you move</h3><p>A test run shows what would happen, without moving anything.</p></td>
+<td width="50%" valign="top"><h3>You decide what comes along</h3><p>Move a folder, save it on your PC, or leave it behind.</p></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><h3>Resumes after a stop</h3><p>What is already uploaded is not sent again.</p></td>
-<td width="50%" valign="top"><h3>Verified afterwards</h3><p>What arrived is compared with what was downloaded.</p></td>
+<td width="50%" valign="top"><h3>Stop whenever you like</h3><p>Carry on later from where you were, without starting over.</p></td>
+<td width="50%" valign="top"><h3>See that everything arrived</h3><p>The app checks the new account and tells you if anything is missing.</p></td>
 </tr>
 </table>
 
