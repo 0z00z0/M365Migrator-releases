@@ -50,12 +50,6 @@
 </p>
 <br>
 
-<p align="center">
-<img src="images/crop-items.png" alt="The item log of a contacts upload, one line per contact with its result.">
-<br>
-<em>Every item accounted for.</em>
-</p>
-<br>
 
 <p align="center">
 <img src="images/crop-log.png" alt="The Log page with a calendar upload, its decision log, and a verify step naming what to do next.">
