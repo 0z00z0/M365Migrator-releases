@@ -6,6 +6,13 @@ Mail, contacts and calendar out of Microsoft 365, to any IMAP, CardDAV and CalDA
 
 **[Download the latest Windows installer](https://github.com/0z00z0/M365Migrator-releases/releases/latest)**
 
+- **Microsoft 365 is only read**: Nothing in the source is changed or deleted.
+- **Nothing to set up**: Sign in in the browser. No app registration, no administrator.
+- **Dry run first**: Preview every step without writing anything.
+- **Folder by folder**: Migrate it, keep it as an .mbox file, or leave it behind.
+- **Resumes after a stop**: What is already uploaded is not sent again.
+- **Verified afterwards**: What arrived is compared with what was downloaded.
+
 ![The Dashboard with mail downloading while calendar and contacts upload.](images/crop-dashboard.png)
 
 *Mail, calendar and contacts side by side, with speed and time left.*
@@ -32,65 +39,12 @@ Mail, contacts and calendar out of Microsoft 365, to any IMAP, CardDAV and CalDA
 
 ## In short
 
-### Mail to IMAP
-
-Folder structure, read and flagged state, original dates.
-
-### Contacts to CardDAV
-
-Contact folders and photos included.
-
-### Calendar to CalDAV
-
-Repeating events stay as rules; attachments and privacy included.
-
-### Microsoft 365 is only read
-
-Sign-in in the browser with three read permissions, no app registration, no administrator.
-
-### A copy on the PC first
-
-Everything is downloaded before anything is uploaded.
-
-### Only adds to the target
-
-Items already there are skipped unless overwrite is chosen.
-
-### Folder by folder
-
-Move it to the new mailbox, keep it as an .mbox file, or leave it behind.
-
-### Date filters
-
-Only mail or events from a chosen date.
-
-### Dry run
-
-Previews every step and writes nothing.
-
-### Resumes
-
-After a stop or a closed app; what is already uploaded is not sent again.
-
-### Throttling
-
-The wait Microsoft 365 asks for is honoured before a retry.
-
-### Verify
-
-Compares what arrived with what was downloaded.
-
-### Nothing fails silently
-
-An item that cannot be fetched or written is named in the log.
-
-### Passwords
-
-Kept in the Windows Credential Manager.
-
-### Signed installer
-
-Per-user, updates itself between migrations.
+- **Mail to IMAP**: Folders, read and flagged state, original dates.
+- **Contacts to CardDAV**: Folders and photos included.
+- **Calendar to CalDAV**: Repeating events and attachments included.
+- **Only adds to the target**: Items already there are skipped.
+- **Nothing fails silently**: A failed item is named in the log.
+- **Signed installer**: Per-user, updates itself.
 
 ## Install
 
