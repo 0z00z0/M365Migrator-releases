@@ -3,6 +3,7 @@
 <h1>M365 Migrator</h1>
 <p>Move your email, calendar and contacts out of Microsoft 365 to a new provider.</p>
 <p><a href="https://github.com/0z00z0/M365Migrator-releases/releases/latest"><b>Download the latest Windows installer</b></a></p>
+<p><sub><a href="https://0z0.xyz/m365migrator/">More about M365 Migrator on 0z0.xyz</a></sub></p>
 </div>
 
 <table>
